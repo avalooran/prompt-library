@@ -22,7 +22,7 @@ Template/Base project structure located at: `https://github.com/avalooran/welog/
 - one service - src/main/java/com/example/demo/service/DocumentService.java
 - one controller - src/main/java/com/example/demo/controller/DocumentController.java
 - Ensure project compiles with selected modules and Spring Boot only
-- 
+
 **Essential Files:**
 - pom.xml, application.properties, Spring Boot main class, one service, one controller
 - Ensure project compiles with selected modules and Spring Boot only
