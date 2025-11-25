@@ -32,11 +32,11 @@ If new project, ask user for project name. DO NOT proceed until user provides na
 **Step 4: Generate Project**
 
 **For Java Projects:**
-- Reference @project_template for Spring Boot structure
+- Reference @project_template_prompt for Spring Boot structure
 - Reference module-specific prompts:
-  - Logger → @logger_prompts
-  - Secrets → @secrets_prompts
-  - File Manager → @filemanager_prompts
+  - Logger → @logger_prompt
+  - Secrets → @secrets_prompt
+  - File Manager → @filemanager_prompt
 - Apply rules:
   - Logger → @logger_rules
   - Secrets → @secrets_rules
@@ -49,11 +49,11 @@ If new project, ask user for project name. DO NOT proceed until user provides na
   - Only selected module dependencies
 
 **For Python Projects:**
-- Reference @python_project_template for structure
+- Reference @python_project_template_prompt for structure
 - Reference module-specific prompts:
-  - Logger → @python_logger
-  - Secrets → @python_secrets_manager
-  - File Manager → @python_file_manager
+  - Logger → @python_logger_prompt
+  - Secrets → @python_secrets_manager_prompt
+  - File Manager → @python_file_manager_prompt
 - Create Python project with:
   - requirements.txt
   - config.py or .env for configuration

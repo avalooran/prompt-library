@@ -1,5 +1,5 @@
 ---
-name: python_file_manager
+name: python_file_manager_prompt
 description: Python file manager module implementation
 ---
 

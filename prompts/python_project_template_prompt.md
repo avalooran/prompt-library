@@ -1,5 +1,5 @@
 ---
-name: python_project_template
+name: python_project_template_prompt
 description: Base Python project template for custom framework onboarding
 ---
 

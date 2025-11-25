@@ -1,21 +1,21 @@
 ---
-name: logger_prompts
-description: Onboarding and setup instructions for the Logger module.
+name: secrets_prompt
+description: Onboarding and setup instructions for the Secrets module.
 ---
-### Logger Module Configuration
+### Secrets Module Configuration
 
 **Metadata:**
-- **Module**: Logger
+- **Module**: Secrets
 - **Version**: 1.0.0
-- **Type**: Core Utility
+- **Type**: Security
 
 **Dependencies:**
 - None
 
 **Configuration Steps:**
 1. Add the Maven dependency.
-2. Configure logging levels in `application.properties`.
-3. Inject `Logger` into your components (Service/Controller).
+2. Configure the secrets source in `application.properties`.
+3. Inject `SecretsManager` into your components.
 
 **Boilerplate Code:**
 Reference the sample project root: `sample_project/`
@@ -23,25 +23,22 @@ Reference the sample project root: `sample_project/`
 **Configuration Properties:**
 Reference the properties in: `sample_project/src/main/resources/application.properties`
 ```properties
-logger.level=INFO
-logger.format=JSON
+secrets.source=ENV
 ```
 
 **Dependency (Maven):**
 ```xml
 <dependency>
     <groupId>test.sample.project</groupId>
-    <artifactId>logger</artifactId>
+    <artifactId>secrets-manager</artifactId>
     <version>1.0.0</version>
 </dependency>
 ```
-
-
 
 **Instruction:**
 Strictly follow the module details above and do not assume any external configurations.
 
 **Code Comments:**
-- Add comments explaining logger configuration properties
-- Document injection patterns and usage examples
-- Include comments for log levels and formatting choices
+- Add comments explaining secrets configuration and security practices
+- Document injection patterns and validation logic
+- Include warnings about secret handling and error cases

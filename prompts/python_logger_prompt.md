@@ -1,5 +1,5 @@
 ---
-name: python_logger
+name: python_logger_prompt
 description: Python logger module implementation
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: filemanager_prompts
+name: filemanager_prompt
 description: Onboarding and setup instructions for the File Manager module.
 ---
 ### File Manager Module Configuration

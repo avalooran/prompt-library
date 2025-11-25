@@ -1,5 +1,5 @@
 ---
-name: project_template
+name: project_template_prompt
 description: Base Spring Boot project template for custom framework onboarding
 ---
 

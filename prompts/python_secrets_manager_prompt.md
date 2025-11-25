@@ -1,5 +1,5 @@
 ---
-name: python_secrets_manager
+name: python_secrets_manager_prompt
 description: Python secrets manager module implementation
 ---
 
